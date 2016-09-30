@@ -32,3 +32,9 @@ grep -InrH ix_mdelay *
 **Replace text multiple files**
 
 grep -rlI m_delay * | xargs sed -i 's/m_delay/ix_mdealy/g'
+
+
+== GDB ==
+find address of symbols
+p &xxx
+info address xxx
